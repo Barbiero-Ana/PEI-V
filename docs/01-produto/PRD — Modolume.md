@@ -1,6 +1,6 @@
 ---
-atualizado: 2026-11-05
-status: para revisão
+atualizado: 2026-11-24
+status: vigente com pendências de validação
 ---
 
 # PRD — Modolume
@@ -24,9 +24,9 @@ O Modolume conecta a prática do aluno às decisões pedagógicas do professor. 
 | --- | --- | --- |
 | Aluno | Praticar com autonomia e acessibilidade | Missões, dicas, retorno imediato e progresso |
 | Professor | Identificar dificuldades e planejar intervenções | Radar por formato, indicadores SMART, planos de aula e atividades |
-| Gestão escolar | Organizar turmas e vínculos | Administração de turmas/usuários (a desenvolver) |
+| Coordenação | Acompanhar a escola e organizar vínculos | Painel de coordenação e vínculos entre professores e turmas |
 | Família | Entender a evolução | Relatório semanal compartilhável |
-| Administrador | Controlar permissões | Gestão de contas (a desenvolver) |
+| Administrador | Controlar usuários, papéis e estrutura escolar | Gestão de equipe, turmas, alunos e registros |
 
 ## 4. Objetivos e critérios de sucesso
 
@@ -81,10 +81,10 @@ Cada módulo tem um PRD próprio, com requisitos, histórias de usuário e crit�
 | --- | --- | --- |
 | 1 | Aplicativo mobile com missões, mapas, gamificação e acessibilidade. | Avançada |
 | 2 | Núcleo compartilhado com regras de negócio, cálculos de aprendizagem e testes. | Avançada |
-| 3 | Painel do professor com indicadores SMART, agenda, planejamento de aulas e criação de atividades, utilizando dados de demonstração. | Avançada |
-| 4 | API, autenticação real, banco de dados, sincronização e distribuição das atividades para o aplicativo (ADR 0015). | Avançada (banco no Railway; falta publicar a API) |
-| ==5== | ==Gestão de usuários, turmas e vínculos para utilização institucional.== | ==Pendente== |
-| ==6== | ==Validação assistida com a escola parceira e avaliação dos critérios de sucesso.== | ==Pendente== |
+| 3 | Painel do professor com indicadores SMART, agenda, planejamento de aulas e criação de atividades. | Implementada; homologações visuais e métricas permanecem pendentes. |
+| 4 | API, autenticação real, banco de dados, sincronização e distribuição das atividades para o aplicativo (ADR 0015). | Implementada e publicada; aceite completo em aparelhos permanece pendente. |
+| 5 | Gestão de usuários, turmas e vínculos para utilização institucional. | Implementada; fluxo institucional ainda requer homologação. |
+| 6 | Validação assistida com a escola parceira e avaliação dos critérios de sucesso. | Pendente. |
 
 ## 7. Diretrizes do produto
 
@@ -93,7 +93,7 @@ Cada módulo tem um PRD próprio, com requisitos, histórias de usuário e crit�
 - Missões em contextos do cotidiano, com manipulação direta e alternativas acessíveis.
 - Mesmas regras matemáticas no mobile e na web, em `packages/core`.
 - Todo indicador mostrado ao professor é SMART: diz o que mede, como é calculado, qual a meta, por que importa e em que período.
-- Interfaces seguem as [[Diretrizes de usabilidade do painel]] (heurísticas de Nielsen, leis de Hick e de Fitts).
+- Interfaces seguem as [Diretrizes de usabilidade do painel](../04-ux/Diretrizes%20de%20usabilidade%20do%20painel.md) (heurísticas de Nielsen, leis de Hick e de Fitts).
 - Respeitar a LGPD, o ECA e os instrumentos de autorização da escola/responsáveis.
 
 ## 8. Dependências e riscos
@@ -118,14 +118,15 @@ Cada módulo tem um PRD próprio, com requisitos, histórias de usuário e crit�
 
 **PRDs de módulo**
 
-- Acesso: [[PRD-01 — Autenticação e controle de acesso]] · [[PRD-02 — Administração de usuários]] · [[PRD-03 — Gestão de turmas]]
-- Aluno: [[PRD-04 — Missões do aluno]] · [[PRD-05 — Gamificação]] · [[PRD-06 — Experiência do aluno]] · [[PRD-07 — Perfil e personalização]] · [[PRD-08 — Acessibilidade]] · [[PRD-09 — Relatório para a família]] · [[PRD-10 — Histórico e sincronização]]
-- Professor: [[PRD-11 — Análise de aprendizagem]] · [[PRD-12 — Painel do professor]] · [[PRD-13 — Planejamento de aulas]] · [[PRD-14 — Atividades do professor]] · [[PRD-15 — Avaliação e feedback]]
-- Transversal: [[PRD-16 — Notificações]] · [[PRD-17 — Qualidade, segurança e restrições]]
+- Acesso: [PRD-01](../02-modulos/PRD-01%20%E2%80%94%20Autentica%C3%A7%C3%A3o%20e%20controle%20de%20acesso.md) · [PRD-02](../02-modulos/PRD-02%20%E2%80%94%20Administra%C3%A7%C3%A3o%20de%20usu%C3%A1rios.md) · [PRD-03](../02-modulos/PRD-03%20%E2%80%94%20Gest%C3%A3o%20de%20turmas.md)
+- Aluno: [PRD-04](../02-modulos/PRD-04%20%E2%80%94%20Miss%C3%B5es%20do%20aluno.md) · [PRD-05](../02-modulos/PRD-05%20%E2%80%94%20Gamifica%C3%A7%C3%A3o.md) · [PRD-06](../02-modulos/PRD-06%20%E2%80%94%20Experi%C3%AAncia%20do%20aluno.md) · [PRD-07](../02-modulos/PRD-07%20%E2%80%94%20Perfil%20e%20personaliza%C3%A7%C3%A3o.md) · [PRD-08](../02-modulos/PRD-08%20%E2%80%94%20Acessibilidade.md) · [PRD-09](../02-modulos/PRD-09%20%E2%80%94%20Relat%C3%B3rio%20para%20a%20fam%C3%ADlia.md) · [PRD-10](../02-modulos/PRD-10%20%E2%80%94%20Hist%C3%B3rico%20e%20sincroniza%C3%A7%C3%A3o.md)
+- Professor: [PRD-11](../02-modulos/PRD-11%20%E2%80%94%20An%C3%A1lise%20de%20aprendizagem.md) · [PRD-12](../02-modulos/PRD-12%20%E2%80%94%20Painel%20do%20professor.md) · [PRD-13](../02-modulos/PRD-13%20%E2%80%94%20Planejamento%20de%20aulas.md) · [PRD-14](../02-modulos/PRD-14%20%E2%80%94%20Atividades%20do%20professor.md) · [PRD-15](../02-modulos/PRD-15%20%E2%80%94%20Avalia%C3%A7%C3%A3o%20e%20feedback.md)
+- Transversal: [PRD-16](../02-modulos/PRD-16%20%E2%80%94%20Notifica%C3%A7%C3%B5es.md) · [PRD-17](../02-modulos/PRD-17%20%E2%80%94%20Qualidade%2C%20seguran%C3%A7a%20e%20restri%C3%A7%C3%B5es.md)
 
 **Outros**
 
-- [[Diretrizes de usabilidade do painel]]
-- [[Índice de ADRs]]
-- [[Contexto do Projeto]]
-- [[Orçamento - Proposta Comercial Modolume]]
+- [Documento do projeto](documento-do-projeto.md)
+- [Diretrizes de usabilidade do painel](../04-ux/Diretrizes%20de%20usabilidade%20do%20painel.md)
+- [Índice de ADRs](../03-decisoes/%C3%8Dndice%20de%20ADRs.md)
+- [Contexto histórico do projeto](../05-referencia/Contexto%20do%20Projeto.md)
+- Proposta comercial: referência citada na versão anterior, mas arquivo não localizado neste repositório; pendente de validação.
